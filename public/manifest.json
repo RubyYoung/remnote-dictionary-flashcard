@@ -1,0 +1,21 @@
+{
+  "author": "Jacob",
+  "name": "remnote-dictionary-flashcard",
+  "description": "remnote-dictionary-flashcard",
+  "enableOnMobile": true,
+  "id": "Jacob-bqekxa3",
+  "manifestVersion": 1,
+  "version": {
+    "major": 0,
+    "minor": 0,
+    "patch": 1
+  },
+  "requestNative": false,
+  "requiredScopes": [
+    {
+      "type": "All",
+      "level": "ReadCreateModify"
+    }
+  ],
+  "repoUrl": "https://github.com/RubyYoung/remnote-dictionary-flashcard.git"
+}
